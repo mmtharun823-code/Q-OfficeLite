@@ -1,0 +1,25 @@
+Command: python -m unittest -v
+
+Environment:
+  Date: 2026-12-25
+  Python: 3.14.6
+  streamlit: 1.69.0
+  pandas: 3.0.3
+  qiskit: 2.6.3
+  qiskit-aer: 0.18.4
+
+STDOUT:
+
+STDERR:
+test_actual_overlap (test_scheduler.SchedulerTests.test_actual_overlap) ... ok
+test_adjacent_meetings_do_not_overlap (test_scheduler.SchedulerTests.test_adjacent_meetings_do_not_overlap) ... ok
+test_capacity_and_assignment (test_scheduler.SchedulerTests.test_capacity_and_assignment) ... ok
+test_conflicting_meetings_get_different_rooms (test_scheduler.SchedulerTests.test_conflicting_meetings_get_different_rooms) ... ok
+test_invalid_time (test_scheduler.SchedulerTests.test_invalid_time) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.014s
+
+OK
+
+Exit code: 0

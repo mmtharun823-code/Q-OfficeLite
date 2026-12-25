@@ -1,0 +1,15 @@
+Q-OFFICE LITE — SUBMISSION CHECKLIST
+[ ] Replace [Your Name], college, and date placeholders (report DOCX/PDF and PPT).
+[x] Install requirements: pip install -r requirements.txt (installed streamlit 1.69.0, pandas 3.0.3, qiskit 2.6.3, qiskit-aer 0.18.4 on Python 3.14.6).
+[ ] Run: streamlit run app.py (verified syntax only; capture live UI run and screenshots).
+[x] Run tests: python -m unittest -v (5/5 passed in 0.014s; see TEST_RESULTS.txt).
+[x] Test two overlapping meetings and verify different rooms (verified via unit test and scheduler script; M001 and M002 assigned separate rooms).
+[ ] Create a tied-room scenario and capture the Qiskit Aer experiment log (default sample rooms Orion & Nova now both have capacity 8; locally Qiskit import is blocked by Windows Application Control on _accelerate, so run on Colab/Linux/Streamlit Cloud or resolve policy to capture a genuine Aer log).
+[ ] Capture genuine screenshots of the running application.
+[ ] Verify the app and links work from another browser/device if deploying remotely.
+[ ] Upload source files to your own GitHub repository or Colab.
+[ ] Add your own repository URL to README/report/PPT.
+[ ] Review every section and be ready to explain the Hadamard gate, measurement, and classical scheduler.
+[ ] Disclose AI assistance and any external code/resources.
+[ ] Submit the PPT, report, source-code link, and supporting evidence through the official form.
+IMPORTANT: Do not mark an item complete until you have personally verified it.
